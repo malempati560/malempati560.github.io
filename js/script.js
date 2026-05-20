@@ -1,0 +1,1 @@
+const current=document.body.dataset.page;document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('active',a.dataset.page===current));
